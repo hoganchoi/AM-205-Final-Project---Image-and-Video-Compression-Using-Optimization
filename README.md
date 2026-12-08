@@ -1,4 +1,4 @@
-# AM 205 final paper (LaTeX project)
+# AM 205 final paper
 
 Chenyu (Austin) Zhang and Hogan Choi. Due **Tue Dec 8, 2026, 5 pm** on Gradescope.
 Draft of Dec 6, 2026, laid out like the course's example paper (`am205-paper-template.pdf`).
