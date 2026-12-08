@@ -19,9 +19,9 @@ Draft of Dec 6, 2026, laid out like the course's example paper (`am205-paper-tem
 | `sections/3_algorithms.tex` | Algorithm 1; ALS and the proof that it finds the SVD; gradient descent analysis; implementation and cost | done, check it |
 | `sections/4_experiments.tex` | Design of E1-E3 with placeholders for numbers and figures | design only |
 | `sections/5_discussion.tex`, `6_conclusion.tex` | Blank (TODO), as agreed | after the results |
-| `sections/A_code.tex` | Code availability (appendix, does not count toward the 10 pages) | TODO |
+| `sections/A_code.tex` | Code availability (appendix, does not count toward the 10 pages) | done(?) |
 | `references.bib` | 12 cited references (alpha style), checked; plus 4 uncited spares (two are possible data sources) | done |
-| `EXPERIMENT_PLAN.md` | Everything Hogan needs to implement and run E1-E3 | for Hogan |
+| `EXPERIMENT_PLAN.md` | Everything Hogan needs to implement and run E1-E3 | done |
 | `figures/` | Put the figure PDFs here under the names in `figures/README.txt` | empty |
 
 ## Placeholders
